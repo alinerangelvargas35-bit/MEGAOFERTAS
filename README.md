@@ -1,3 +1,3 @@
-# Welcome to your Lovable project
+# Projeto de loja pascoa
 
-TODO: Document your project here
+
